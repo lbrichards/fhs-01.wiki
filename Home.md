@@ -2,7 +2,8 @@ Welcome to the fhs-01 wiki!
 こちらのウィキには、プログラミングの学習を役立つコメント、メモ、アドバイスなどを書き見ましょう。
 
 Markdownテスト：
-python```import sys
+```python
+import sys
 import calendar
 
 year = 2013
